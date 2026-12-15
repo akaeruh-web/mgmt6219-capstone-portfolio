@@ -5,7 +5,7 @@
 This Group 1 Riipen capstone examined historical client and legal matter records for an Ontario law firm to support service improvement and operational planning. The original brief concerned customer feedback, but the available records did not include actual satisfaction ratings. The team therefore used descriptive analytics rather than predictive modeling or satisfaction scoring.
 
 ## My role
-I was a member of Group 1. [Replace this sentence with two or three specific tasks you personally completed, and identify the relevant artifact.] The dashboard, cleaned workbook, report and presentation were collective team deliverables.
+I was a member of Group 1. My primary contribution was developing business recommendations based on the analytical findings. I focused on improving client follow-up, service planning, data quality and operational decision-making. The dashboard, cleaned workbook, report and presentation were collective team deliverables.
 
 ## Key skills and tools
 - Excel and ETL: standardizing dates, codes and locations, preserving identifiers and documenting quality issues. See [data preparation](documentation/data_preparation.md).
